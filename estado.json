@@ -1,8 +1,8 @@
 {
-  "comprobado": "2026-11-29T20:52:21Z",
+  "comprobado": "2026-11-30T02:55:37Z",
   "correcto": true,
   "codigo": "200",
-  "respuesta_ms": 755,
-  "certificado_dias": 30,
+  "respuesta_ms": 865,
+  "certificado_dias": 89,
   "problemas": []
 }
